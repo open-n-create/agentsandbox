@@ -1,0 +1,6 @@
+{
+  "name": "restricted-example",
+  "network_mode": "deny",
+  "filesystem_mode": "read-only",
+  "max_processes": 32
+}
